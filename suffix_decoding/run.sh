@@ -1,0 +1,1 @@
+python simulator.py --format jsonl ../dataset/simple1.jsonl --num-eval 1 --tokenizer /mnt/e/LLM/models/Qwen2.5-0.5B/ 

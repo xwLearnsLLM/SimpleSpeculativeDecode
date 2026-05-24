@@ -1,0 +1,14 @@
+dataset=../dataset/mix.txt, N_MAX_TOKS=1, N_MAX_REQUEST_COUNT=99
+DrafterSuffix_Local , 151643T, 6 reqs, P:D=74656:4757, 3749 steps, acc/draft = 0.2689 / 0.8552 = 0.3140
+DrafterSuffix_Global, 151643T, 6 reqs, P:D=74656:4757, 3759 steps, acc/draft = 0.2655 / 0.9037 = 0.2935
+DrafterMOP   _Global, 151643T, 6 reqs, P:D=74656:4757, 3710 steps, acc/draft = 0.2827 / 0.9695 = 0.2913
+
+dataset=../dataset/update10.jsonl, N_MAX_TOKS=1, N_MAX_REQUEST_COUNT=99
+DrafterSuffix_Local , 151643T, 10 reqs, P:D=15678:1815, 1175 steps, acc/draft = 0.5447 / 0.9489 = 0.5734
+DrafterSuffix_Global, 151643T, 10 reqs, P:D=15678:1815, 1013 steps, acc/draft = 0.7947 / 0.9812 = 0.8090
+DrafterMOP   _Global, 151643T, 10 reqs, P:D=15678:1815, 994 steps, acc/draft = 0.8340 / 0.9980 = 0.8348
+
+dataset=../dataset/extract10.jsonl, N_MAX_TOKS=1, N_MAX_REQUEST_COUNT=99
+DrafterSuffix_Local , 151643T, 10 reqs, P:D=6978:319, 260 steps, acc/draft = 0.2269 / 0.5577 = 0.4062
+DrafterSuffix_Global, 151643T, 10 reqs, P:D=6978:319, 217 steps, acc/draft = 0.5115 / 0.8203 = 0.6228
+DrafterMOP   _Global, 151643T, 10 reqs, P:D=6978:319, 210 steps, acc/draft = 0.5619 / 0.8905 = 0.6303

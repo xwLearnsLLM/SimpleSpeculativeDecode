@@ -1,0 +1,4 @@
+/mnt/d/SuffixDecode/suffix_decoding/build/CMakeFiles/_C.dir
+/mnt/d/SuffixDecode/suffix_decoding/build/CMakeFiles/nanobind-static.dir
+/mnt/d/SuffixDecode/suffix_decoding/build/CMakeFiles/edit_cache.dir
+/mnt/d/SuffixDecode/suffix_decoding/build/CMakeFiles/rebuild_cache.dir
